@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.85"
 description = "Parse, validate and format Swiss AVS (AHV) social security numbers"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/nhedger/avs13"
 readme = "README.md"
 keywords = ["avs", "ahv", "navs13", "ahvn13", "switzerland"]
 categories = ["parser-implementations", "no-std::no-alloc"]
