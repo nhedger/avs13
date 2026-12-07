@@ -1,0 +1,30 @@
+[package]
+name = "avs13"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Parse, validate and format Swiss AVS (AHV) social security numbers"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["avs", "ahv", "navs13", "ahvn13", "switzerland"]
+categories = ["parser-implementations", "no-std::no-alloc"]
+
+[features]
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { version = "1", default-features = false, optional = true }
+
+[dev-dependencies]
+serde_json = "1"
+
+[[test]]
+name = "serde"
+required-features = ["serde"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
